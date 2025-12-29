@@ -52,7 +52,7 @@
 		"@types/prompts": "^2.4.9",
 		"prettier": "^3.6.2",
 		"typescript": "^5.5.2",
-		"vitest": "~3.2.0"
+		"vitest": "~4.0.16"
 	},
 	"keywords": [
 		"cloudflare",
